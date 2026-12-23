@@ -5,7 +5,7 @@
 - <b>Labs</b>
   - [Active Directory](link)
 - <b>Web Development</b>
-  - [Brook-haven Bookstore](https://github.com/Aleshia-Pettenger/Book-Haven-Bookstore)
+  - [Book-haven Bookstore](https://github.com/Aleshia-Pettenger/Book-Haven-Bookstore)
 
 <h2> 📁 Certifications</h2>
 
